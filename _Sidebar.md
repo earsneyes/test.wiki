@@ -1,1 +1,2 @@
-[[home|home]]
+[[Home|Home]]
+[[Software|Software]]
