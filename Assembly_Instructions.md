@@ -1,1 +1,0 @@
-##Connect ESCs and peripherals to the BBBMINi##
