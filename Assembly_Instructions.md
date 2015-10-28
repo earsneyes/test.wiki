@@ -1,0 +1,1 @@
+##How to connect the ESCs, Motors and Propellers to the BBBMINi##
