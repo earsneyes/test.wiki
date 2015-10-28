@@ -4,4 +4,4 @@
 
 [[Software|Software]]
 
-[[Assembly Instructions|Assembly_Instructions]]
+[[Assembly_Instructions|Assembly Instructions]]
