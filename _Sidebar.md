@@ -2,6 +2,5 @@
 
 [[Hardware|Hardware]]
 
-[[Software|Software]]
 
-[[Assembly_Instructions|Assembly Instructions]]
+[[Software|Software]]
