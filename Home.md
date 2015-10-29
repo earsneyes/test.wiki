@@ -1,4 +1,3 @@
-# Welcome
 
 This documentation is a community afford and can be edited on GitHub in markdown.
 Please consider contributing if you find mistakes, typos or missing topics by sending a pull request.
